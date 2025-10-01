@@ -42,7 +42,7 @@ button{
     cursor: pointer;
 }
 button:hover {
-    background: rgb(227, 0, 0);
+    background: #05C2BB;
     color: rgb(0, 0, 0);
 }
     
